@@ -16,14 +16,14 @@ I used ChatGPT to review my answers on natural language processing and identify 
 
 ## Projects Completed in This Course
 
-- Project 1, Chapter 1 — Machine Learning Review<br>
-- Project 2, Chapter 3 — Classification<br>
-- Project 3, Chapter 5 — Support Vector Machines<br>
-- Project 4, Chapter 6 — Decision Trees<br>
-- Project 5, Chapter 8 — Dimensionality Reduction<br>
-- Project 6, Chapter 10 — Artificial Neural Networks<br>
-- Project 7, Chapter 16 — Natural Language Processing<br>
+- Project 1, Chapter 1 — Machine Learning Review · [Word document](./Week_1_Machine_Learning_Review.docx)<br>
+- Project 2, Chapter 3 — Classification · [Open in Colab](https://colab.research.google.com/drive/1mtG_d7FzGswrUvGtokF9uL1UlH6tPduq?usp=sharing)<br>
+- Project 3, Chapter 5 — Support Vector Machines · [Open in Colab](https://colab.research.google.com/drive/1H5uiwK7uP1gstA1yFL_L4EUnbTjadE35?usp=sharing)<br>
+- Project 4, Chapter 6 — Decision Trees · [Open in Colab](https://colab.research.google.com/drive/1cegmW86ZkmtdckeaRAH3HMtNtRtUFnHe?usp=sharing)<br>
+- Project 5, Chapter 8 — Dimensionality Reduction · [Open in Colab](https://colab.research.google.com/drive/1-fn8hGVE9W6Lf9OJz-J_Z15LRd7zfn3Y)<br>
+- Project 6, Chapter 10 — Artificial Neural Networks · [Open in Colab](https://colab.research.google.com/drive/1CI7LFNr2ErBP3jPQYzSSMtHN2zgpfli8?usp=sharing)<br>
+- Project 7, Chapter 16 — Natural Language Processing · [Open in Colab](https://colab.research.google.com/drive/1Q0yYR-BX9TbhylGgHfY7XZSZIbVRKUKs?usp=sharing)<br>
 
-## Link to the Project Notebooks
+## Google Drive Folder
 
-The shared Google Drive folder link is pending.<br>
+The shared `AI_For_Business` folder link is pending.<br>
