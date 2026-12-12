@@ -26,4 +26,4 @@ I used ChatGPT to review my answers on natural language processing and identify 
 
 ## Google Drive Folder
 
-[Open the AI_For_Business folder in Google Drive](https://drive.google.com/drive/folders/1LZeFYNkP0sf_UeIwURS85p376baQF183)<br>
+[Open the AI_For_Business folder in Google Drive](https://drive.google.com/drive/folders/1bFt1OClXGEJoBjQeuY1jGqPerJ6Ay-jn)<br>
